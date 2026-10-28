@@ -7,6 +7,7 @@ const quotes = [
     { text: "Essentially, all models are wrong, but some are useful.", author: "George Box" },
     { text: "I have no special talent. I am only passionately curious.", author: "Albert Einstein" },
 	{ text: "Somewhere, something incredible is waiting to be known.", author: "Carl Sagan" },
+	{ text: "Anyone who stops learning is old, whether at twenty or eighty. Anyone who keeps learning stays young.", author: "Henry Ford" },
     { text: "An investment in knowledge pays the best interest.", author: "Benjamin Franklin" },
     { text: "I am, somehow, less interested in the weight and convolutions of Einstein's brain than in the near certainty that people of equal talent have lived and died in cotton fields and sweatshops.", author: "Stephen Jay Gould" },
     { text: "Research is to see what everybody else has seen, and to think what nobody else has thought.", author: "Albert Szent-Gyorgyi" }
